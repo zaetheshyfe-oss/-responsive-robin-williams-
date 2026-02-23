@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Robin Williams - Contact</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">Robin Williams</div>
+            <button class="nav-toggle">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-container">
+        <section class="contact-section">
+            <h3>Sign Up for the Fan Club</h3>
+
+            <form class="contact-form">
+                <label>
+                    First Name:
+                    <input type="text" name="firstName">
+                </label>
+
+                <label>
+                    Last Name:
+                    <input type="text" name="lastName">
+                </label>
+
+                <label>
+                    Email:
+                    <input type="email" name="email">
+                </label>
+
+                <label>
+                    Street Address:
+                    <input type="text" name="street">
+                </label>
+
+                <label>
+                    City:
+                    <input type="text" name="city">
+                </label>
+
+                <label>
+                    State:
+                    <input type="text" name="state">
+                </label>
+
+                <label>
+                    Zip:
+                    <input type="text" name="zip">
+                </label>
+
+                <input type="submit" value="Submit" class="submit-btn">
+            </form>
+        </section>
+    </main>
+    <script>
+    const nav = document.querySelector('.navbar');
+    const toggle = document.querySelector('.nav-toggle');
+
+    toggle.addEventListener('click', () => {
+        nav.classList.toggle('open');
+    });
+</script>
+
+</body>
+</html>
